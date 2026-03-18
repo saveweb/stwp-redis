@@ -1,0 +1,3 @@
+user default on >AdminPass123 ~* &* +@all
+user replica_user on >ReplicaPass123 ~* +psync +replconf +ping
+user app_restricted on >YourSecurePassword ~app:* ~cache:* +@read +@write -@admin -@dangerous

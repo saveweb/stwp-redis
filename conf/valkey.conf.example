@@ -1,0 +1,4 @@
+dir /data
+save 60 1
+aclfile /conf/users.acl
+loadmodule /modules/libredis-roaring-v1.7.2.so

@@ -1,0 +1,12 @@
+services:
+  valkey:
+    image: valkey/valkey:latest
+    restart: always
+    entrypoint: ["sh", "/entrypoint.sh"]
+    ports:
+      - "6379:6379"
+    volumes:
+      - ./entrypoint.sh:/entrypoint.sh
+      - ./data:/data
+      - ./conf:/conf
+      - ./modules:/modules
